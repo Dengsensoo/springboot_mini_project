@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>쇼핑몰 메인</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<header>
+    <h1>온라인 쇼핑몰</h1>
+    <nav>
+        <a th:href="@{/}">홈</a>
+        <a th:href="@{/signup}">회원가입</a>
+        <a th:href="@{/login}">로그인</a>
+        <a th:href="@{/board}">게시판</a>
+    </nav>
+</header>
+<main>
+    <h2>베스트 상품</h2>
+    <div class="product-list">
+        <div class="product">상품 A</div>
+        <div class="product">상품 B</div>
+        <div class="product">상품 C</div>
+    </div>
+</main>
+<footer>
+    <p>© 2025 쇼핑몰</p>
+</footer>
+</body>
+</html>
